@@ -4,7 +4,7 @@ You're probably looking at this page because you've clicked on the `learn how to
 
 # Error reporting.
 
-Suppose something is wrong with the website. Either it doesn't do what it's supposed to, it throws you an error in your face or there's something you wish to see different. You'll probably want to notify us, the developers of the website, (you may also know us as the Have You Tried Turning It Off And On Again committee) of the issue.
+Suppose something is wrong with the website. Either it doesn't do what it's supposed to, it throws you an error in your face or there's something you wish to see different. You'll probably want to notify us, [the developers of the website](https://www.haveyoutriedturningitoffandonagain.nl), (you may also know us as the Have You Tried Turning It Off And On Again committee) of the issue.
 
 If you've gotten an error page (the `Houston, we have a problem!` page) chances are we have already been notified as part of an automated system. We will receive an e-mail and take on the problem as soon as we are able. Unless the error page specifically mentions the we have not been notified, you can stop reading here and go back to what you were doing.
 
