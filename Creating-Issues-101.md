@@ -25,7 +25,7 @@ In the *title* field, please provide a clear and concise summary of your issue. 
 In the *comment* field you'll describe your issue in more detail. It's called a comment because there can be multiple for one issue. If we find something, or need additional information, we'll be commenting on your issue, and you can then again reply with another comment. The first comment on an issue needs to contain every piece of information we may need to solve the problem. Please already provide all information you can. If you don't, chances are we'll have to ask you again and resolving your issue takes more time than necessary.
 
 Things to include when you're reporting on an problem are:
-* What page is your issue about?
+* What page or functionality is your issue about?
 * What were you trying to do?
 * What did you expect would happen?
 * What did happen instead?
