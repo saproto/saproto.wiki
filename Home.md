@@ -1,5 +1,5 @@
-# Welcome to the saproto wiki!
+# Welcome to the S.A. Proto ICT Wiki!
 
-Any information that is relevant for working with our GitHub repository can be found here. For information over the association itself, please [visit the website](https://www.proto.utwente.nl) itself. If you want instructions on how to fork this project and get it running, please do [read the readme](https://github.com/saproto/saproto#readme).
+This wiki will become the central hub for all information concerning the ICT landscape for Study Association Proto. For information over the association itself, please [visit the website](https://www.proto.utwente.nl) itself. If you want instructions on how to fork this project and get it running, please do [read the readme](https://github.com/saproto/saproto#readme).
 
-Cheers!
+This is a public wiki in the hopes that it will help members of the association, and current and future members of the Have You Tried Turning It Off And On Again committe, understand the inner workings of the ICT landscape. It can be used both in order to gain some insight in the ICT landscape if you are interested, or as reference material if you're trying to carry out committee duties.
