@@ -36,6 +36,8 @@ Using this information, we will be able to reproduce your problem to get to the 
 
 # I've created an issue. What now?
 
+_Please see [this note](https://github.com/saproto/saproto/wiki/Feature-Proposals) for feature proposals._
+
 As soon as you create a new issue (or comment on an existing one) we'll be notified via several channels. There's no need to send an e-mail stating that you've created an issue. Usually within a few hours we'll take a first look at your issue. We'll assign them to labels and a milestone, and wherever possible, already to one of the developers. You can see all of this on the right if your newly created issue. This will give you an indication of the status your issue. Any status change, or comment from us, will likely result in an e-mail from GitHub. This way you'll stay up to date on your issue!
 
 At some point we will fix your issue. Usually this well be via a *commit*, or an update of the website code. You can see this update in your issue. When an issue is fixed, it will be closed. Please be aware that even if the issue is closed, you can still add new comments or even re-open the issue.
