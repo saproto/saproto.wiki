@@ -1,7 +1,5 @@
 This section outlines the accounts and services that connect all of S.A. Proto's IT-landscape together. If you're ever confused what account you need to use for what service and why? Look no further, this section's got you covered. This section also lists various settings you'll need to use some services like e-mail, the network drives etc. Each sub-section also contains some _technical background_. These sub-sections are intended for those interested in the inner workings, and of course for the Have You Tried Turning It Off And On Again committee. If you're only here looking to get the basic info, you can skip this sections.
 
-Jump to [The Proto Account](https://github.com/saproto/saproto/wiki/Accounts-%26-Services-for-Members/_edit#the-proto-account)
-
 # Services and Settings
 
 _Under construction..._
