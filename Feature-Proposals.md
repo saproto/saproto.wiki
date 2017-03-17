@@ -1,5 +1,0 @@
-# Special notes for feature proposals
-
-Due to the number of feature proposals we get, we need to prioritize feature proposals. We will assign the label `feature-proposal` for new proposals. Unless the feature is immediately promoted by the Have You Tried Turning It Off And On Again committee or the board of S.A. Proto, you need to collect likes from the association in order to make your feature proposal stand out from the other proposals.
-
-You can collect likes by having others "thumbs up" your issue (you can do this by clicking on the smiley next to the issue and selecting the thumbs up, you need to be logged in to GitHub to do this). For now, we will prioritize feature proposals when they reach 20 "thumbs up". You can distinguish a feature proposal slated for implementation by the `to-be-implemented` label.
