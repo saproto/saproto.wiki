@@ -44,4 +44,10 @@ At some point we will fix your issue. Usually this well be via a *commit*, or an
 
 **Please note** that issues may not be fixed directly, or even within a few weeks. We need to prioritize issues since we cannot attend to all of them directly (we're also just students volunteering their time for one of Proto's committees). We'll usually take on bug reports, server issues and hardware issues first, after which we'll focus on feature requests. We see every new issue and will eventually look at each one, but please understand that we also have a full-time study to focus on. :)
 
+# Special notes for feature proposals
+
+Due to the number of feature proposals we get, we need to prioritize feature proposals. We will assign the label `feature-proposal` for new proposals. Unless the feature is immediately promoted by the Have You Tried Turning It Off And On Again committee or the board of S.A. Proto, you need to collect likes from the association in order to make your feature proposal stand out from the other proposals.
+
+You can collect likes by having others "thumbs up" your issue (you can do this by clicking on the smiley next to the issue and selecting the thumbs up, you need to be logged in to GitHub to do this). For now, we will prioritize feature proposals when they reach 20 "thumbs up". You can distinguish a feature proposal slated for implementation by the `to-be-implemented` label.
+
 *If, after reading this, you still have questions about issue tracking via GitHub please do ask us via e-mail, or by joining our channel #hyttioaoac-public on the S.A. Proto Slack.*
