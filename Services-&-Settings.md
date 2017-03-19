@@ -15,7 +15,7 @@ S.A. Proto doesn't use e-mail boxes for e-mail delivery. So you won't need any I
 If you wish to also be able to send e-mails from your Proto e-mail address, you can use the following settings in your favorite e-mail client:
 
 * SMTP Server: **mail.proto.utwente.nl**
-* Port: **465** using **STARTTLS**
+* Port: **587** using **STARTTLS**
 * Username: **[proto-username](https://github.com/saproto/saproto/wiki/The-Proto-Account)**
 
 # Network drives
