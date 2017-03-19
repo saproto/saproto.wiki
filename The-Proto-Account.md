@@ -12,11 +12,11 @@ You can change your password on your dashboard. If you don't know your password,
 
 For all external services you will find below, you cannot log-in with your e-mail or UTwente account but have to log in with your Proto account. This means that these services are only available to members (which is intentional) and can only be accessed using your Proto password, **not** your UTwente password.
 
-## Using your UTwente account
+# Using your UTwente account
 
 Some people use their University of Twente credentials to log in to the website or the OmNomCom. These people log in with their student or employee number and the password they use to log in to eduroam, Osiris, Blackboard etc. It is important to understand that this is **not** your Proto account, but merely an extra convenience we built in so you don't have to remember an extra account (your Proto account) if you don't need your Proto account for anything else. You cannot use your UTwente account for anything outside the website. This seems logical, as also external members and users (who do not have a UTwente account) also to be able to become a member and log in. All of this may be confusing to longer-time members who have only known logging in with their UTwente account up until reading this page.
 
-## Technical background
+# Technical background
 
 This sub-sections are intended for those interested in the inner workings, and of course for the Have You Tried Turning It Off And On Again committee. If you're only here looking to get the basic info, you can stop here.
 
