@@ -80,6 +80,6 @@ If you have a special project for which you want to host your own website and/or
 
 **E-mail**
 
-* Host: **atalanta.saproto.nl
+* Host: **atalanta.saproto.nl**
 * Port: **587** (SMTP), **993** (IMAP) or **995** (POP) (all with **SSL/TLS**)
 * Username: **hosting-username** or **full e-mail** of the mailbox you created in DirectAdmin
