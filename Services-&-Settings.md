@@ -62,7 +62,7 @@ If you have a special project for which you want to host your own website and/or
 * You'll receive a **hosting username** and accompanying password.
 * Each database you configure will have its own username and password.
 * Each e-mail inbox you configure has its own password.
-* **SSH access** to the server is **not** possible.
+* **SSH access** to the server is **not** possible, except for the _Have You Tried Turning It Off And On Again committee_.
 * **Secure your website with SSL**. You can use the DirectAdmin built-in Let's Encrypt module to request free auto-renewing certificates. The _Have You Tried Turning It Off And On Again committee_ will check this periodically.
 
 **FTP**
@@ -83,3 +83,12 @@ If you have a special project for which you want to host your own website and/or
 * Host: **atalanta.saproto.nl**
 * Port: **587** (SMTP), **993** (IMAP) or **995** (POP) (all with **SSL/TLS**)
 * Username: **hosting-username** or **full e-mail** of the mailbox you created in DirectAdmin
+
+**SSH**
+
+Some _Have You Tried Turning It Off And On Again committee_ members develop on the website using a virtual host on our web server. These people can request SSH access with the _Have You Tried Turning It Off And On Again committee_.
+
+* Host: **atalanta.saproto.nl**
+* Port: **22**
+* Username: **hosting-username**
+* Authentication: password authentication is **disabled**, only **public key authentication** is possible
