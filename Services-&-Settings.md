@@ -68,7 +68,7 @@ If you have a special project for which you want to host your own website and/or
 **FTP**
 
 * Host: **atalanta.saproto.nl**
-* Port: **21** (currently no SSL)
+* Port: **21** (currently no SSL, we're working on it!)
 * Username: your **hosting-username** or what you set in DirectAdmin
 
 **MySQL**
