@@ -1,8 +1,4 @@
-This section outlines the accounts and services that connect all of S.A. Proto's IT-landscape together. If you're ever confused what account you need to use for what service and why? Look no further, this section's got you covered. This section also lists various settings you'll need to use some services like e-mail, the network drives etc. Each sub-section also contains some _technical background_. These sub-sections are intended for those interested in the inner workings, and of course for the Have You Tried Turning It Off And On Again committee. If you're only here looking to get the basic info, you can skip this sections.
-
-# Services and Settings
-
-_Under construction..._
+This section outlines the accounts that connect all of S.A. Proto's IT-landscape and services together. If you're ever confused what account you need to use for what service and why? Look no further, this section's got you covered.
 
 # The Proto Account
 
@@ -21,6 +17,8 @@ For all external services you will find below, you cannot log-in with your e-mai
 Some people use their University of Twente credentials to log in to the website or the OmNomCom. These people log in with their student or employee number and the password they use to log in to eduroam, Osiris, Blackboard etc. It is important to understand that this is **not** your Proto account, but merely an extra convenience we built in so you don't have to remember an extra account (your Proto account) if you don't need your Proto account for anything else. You cannot use your UTwente account for anything outside the website. This seems logical, as also external members and users (who do not have a UTwente account) also to be able to become a member and log in. All of this may be confusing to longer-time members who have only known logging in with their UTwente account up until reading this page.
 
 ## Technical background
+
+This sub-sections are intended for those interested in the inner workings, and of course for the Have You Tried Turning It Off And On Again committee. If you're only here looking to get the basic info, you can stop here.
 
 Proto accounts are stored on two systems.
 
