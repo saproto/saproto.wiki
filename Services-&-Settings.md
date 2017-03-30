@@ -45,9 +45,22 @@ If you have been granted access (access can be requested via the _Association Bo
 * Double-click the printer.
 * Wait for driver installation.
 
-**Mac OS**
+**macOS**
 
-_Coming soon_
+* Open System Preferences and navigate to Printers & Scanners.
+* Click the **+** button below the list of printers.
+* Right-click next to the search bar, and select **Customize Toolbar...**
+* Drag the **Advanced** icon to the toolbar.
+* Click the newly added **Advanced** icon.
+* Wait for the entry fields to appear. This might take a bit.
+* Choose **Windows printer via spoolss** for Type.
+* Enter **smb://130.89.190.30/Seadevil** in the URL field.
+* Enter **Seadevil** (or any other name you like for the printer) in the Name field.
+* Select **Select Software...** in the Use dropdown.
+* Select **HP LaserJet Series PCL 4/5**.
+* Click add.
+
+When using the printer for the first time, you are asked for your credentials. Use your **[proto-username](https://github.com/saproto/saproto/wiki/The-Proto-Account)** and the associated password.
 
 # VPN
 
