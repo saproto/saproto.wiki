@@ -68,9 +68,9 @@ When using the printer for the first time, you are asked for your credentials. U
 
 S.A. Proto hosts an OpenVPN server you can use if you wish to connect to any of Proto's services from outside the campus. The most relevant use case right now is for accessing the network shares from outside the campus. You do not need a UTwente account in order to access this VPN, however, this VPN firewalls access only to Proto services.
 
-You can follow [this manual](https://www.utwente.nl/en/lisa/ict/manuals/network/vpn/) to get OpenVPN up and running. Instead of using the configuration file provided by the University of Twente, you have to use [this configuration file](https://utils.saproto.nl/vpn/saproto.ovpn).
-
 You can log-in using your Proto username and password.
+
+You can follow [this manual](https://www.utwente.nl/en/lisa/ict/manuals/network/vpn/) to get OpenVPN up and running. Instead of using your UTwente credentials, you'll use your Proto credentials, and instead of the configuration file provided by the University of Twente, you have to use [this configuration file](https://utils.saproto.nl/vpn/saproto.ovpn).
 
 # Shared Hosting
 
