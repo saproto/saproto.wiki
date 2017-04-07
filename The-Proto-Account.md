@@ -8,9 +8,9 @@ If you can log in on the website of Proto, you have a Proto account. This Proto 
 
 On the website and on the OmNomCom you can log in to your Proto account using your e-mail and password. If you're a member, your account also has a username. If you don't know your username, head over to your [dashboard](https://www.proto.utwente.nl/user/dashboard) and check the "update account" panel. It'll show you your username. It has been automatically generated for you and you cannot change it. You can use this username instead of your e-mail when logging in to the site and the OmNomCom to save some time.
 
-You can change your password on your dashboard. If you don't know your password, didn't set your password yet (a common case for people who are member for over a year, who have been logging in with their UTwente account) or your password doesn't seem to work, you can set a new Proto password using the [password reset page](https://www.proto.utwente.nl/password/email). If you have a UTwente account linked to your Proto account (see below) you can alternatively use your UTwente password as your old password on the dashboard in order to set a new password.
+You can change your password on your dashboard. If you don't know your password, didn't set your password yet (a common case for people who are member for over a year, who have been logging in with their UTwente account) or your password doesn't seem to work, you can set a new Proto password using the [password reset page](https://www.proto.utwente.nl/password/email).
 
-For all external services you will find below, you cannot log-in with your e-mail or UTwente account but have to log in with your Proto account. This means that these services are only available to members (which is intentional) and can only be accessed using your Proto password, **not** your UTwente password.
+Outside of the website (this includes the OmNomCom) you cannot log-in with your e-mail or UTwente account but have to log in with your Proto account. This means that these services are only available to members (which is intentional) and can only be accessed using your Proto password, **not** your UTwente password.
 
 # Using your UTwente account
 
